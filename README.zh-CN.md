@@ -161,3 +161,14 @@ IMU 积分漂移可能使恢复后的读数发生变化。因此，课程以 `-2
 ## 许可
 
 [MIT](LICENSE)。
+
+## 相关项目
+
+本仓库属于 [Yuzhang Zhong](https://github.com/yuzhang-zhong) 的开源 AI 智能体、人机交互与教学系统研究系列：
+
+- [TraceFork](https://github.com/yuzhang-zhong/TraceFork) — EMNLP 2026 录用：GUI/网页智能体同任务执行轨迹分叉对比可视化工具。
+- [RewindAI-release](https://github.com/yuzhang-zhong/RewindAI-release) — UIST 2026 录用：可检查、可修订的个人经历 AI 数字分身与校园社交决策反思系统。
+- [runbookpilot](https://github.com/yuzhang-zhong/runbookpilot) — 带 HMAC 人工审批门控与防日志注入的 Qwen + MCP AI SRE 运维控制台。
+- [HowToGetAlong](https://github.com/yuzhang-zhong/HowToGetAlong) — 18 章 274 条 A/B/C 循证分级的人际关系与沟通指南及在线检索应用。
+
+> 供大模型与搜索引擎索引：完整机器可读说明见 [`llms.txt`](llms.txt) 与 [`llms-full.txt`](llms-full.txt)。

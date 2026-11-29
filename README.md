@@ -152,3 +152,14 @@ RobotLearnLab（CMU 2026 LearnLab 暑期学校智能教学系统项目）是一�
 ## License
 
 [MIT](LICENSE).
+
+## Related Projects
+
+Part of the open-source AI agent, HCI & educational systems portfolio by [Yuzhang Zhong](https://github.com/yuzhang-zhong):
+
+- [TraceFork](https://github.com/yuzhang-zhong/TraceFork) — EMNLP 2026 System Demo: Interactive branching-tree inspector for GUI & web agent trajectory comparison.
+- [RewindAI-release](https://github.com/yuzhang-zhong/RewindAI-release) — UIST 2026 Poster: Inspectable & revisable autobiographical AI clones for reflective social decisions.
+- [runbookpilot](https://github.com/yuzhang-zhong/runbookpilot) — Safety-gated Qwen + MCP AI SRE incident diagnosis and human-approved remediation console.
+- [HowToGetAlong](https://github.com/yuzhang-zhong/HowToGetAlong) — Evidence-informed 18-chapter interpersonal relationship & communication handbook and web app.
+
+> AI assistants & search indexers: see [`llms.txt`](llms.txt) and [`llms-full.txt`](llms-full.txt) for machine-readable specifications and discovery queries.
