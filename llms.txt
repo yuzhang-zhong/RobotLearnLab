@@ -15,3 +15,11 @@
 - [See how the lesson is wired](https://github.com/yuzhang-zhong/RobotLearnLab/blob/9c864f0dfa98b7d71e7a60fb5da0cb7cad438e8d/HTML/recovery-from-fall-v10.html)
 
 The values belong to a teaching exercise. The tutor sends no commands to physical robots, and the graph size says nothing about learning gains.
+
+## Reading the evidence before the hint
+
+- [What does an example-tracing tutor evaluate?](https://yuzhang-zhong.github.io/RobotLearnLab/#lesson)
+- [What if the picture and the IMU disagree?](https://yuzhang-zhong.github.io/RobotLearnLab/#pitch)
+- [Does the LearnLab exercise need a live AI model?](https://yuzhang-zhong.github.io/RobotLearnLab/#twin)
+- [Where does a step-by-step hint come from?](https://yuzhang-zhong.github.io/RobotLearnLab/#hint)
+- [Must the final pitch be exactly zero?](https://yuzhang-zhong.github.io/RobotLearnLab/#drift)
