@@ -21,5 +21,5 @@ The values belong to a teaching exercise. The tutor sends no commands to physica
 - [What does an example-tracing tutor evaluate?](https://yuzhang-zhong.github.io/RobotLearnLab/#lesson)
 - [What if the picture and the IMU disagree?](https://yuzhang-zhong.github.io/RobotLearnLab/#pitch)
 - [Does the LearnLab exercise need a live AI model?](https://yuzhang-zhong.github.io/RobotLearnLab/#twin)
-- [Where does a step-by-step hint come from?](https://yuzhang-zhong.github.io/RobotLearnLab/#hint)
+- [Can students get step-by-step hints without a language model?](https://yuzhang-zhong.github.io/RobotLearnLab/#hint)
 - [Must the final pitch be exactly zero?](https://yuzhang-zhong.github.io/RobotLearnLab/#drift)
