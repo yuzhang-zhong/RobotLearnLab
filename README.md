@@ -20,6 +20,8 @@ Built for the **Intelligent Tutoring System (ITS) track at the CMU 2026 LearnLab
 > [!IMPORTANT]
 > This is a supervised teaching prototype, not an autonomous fall-recovery controller. Its pitch thresholds and motion mappings belong to this lesson and are not universal safety limits for other robots. Any work with physical hardware needs supervision, mechanical support, and a clear workspace.
 
+[How can a robotics tutor teach students to question a sensor reading?](https://yuzhang-zhong.github.io/RobotLearnLab/)
+
 ## The learning loop
 
 <p align="center"><img src="HTML/Assets/ainex-robot.png" width="160" alt="AINEX humanoid robot asset included in the tutoring interface" /></p>

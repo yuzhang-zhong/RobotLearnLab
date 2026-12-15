@@ -20,6 +20,8 @@
 > [!IMPORTANT]
 > 本项目是教学原型，而非自主跌倒恢复控制器。课程里的俯仰角阈值与动作映射仅适用于本教学案例，不能直接套用到其他机型；实际操作实体机器人需要现场监护、保护支架和开阔场地。
 
+[机器人教学里，怎样让学生学会核对传感器读数？](https://yuzhang-zhong.github.io/RobotLearnLab/zh/)
+
 <a id="the-learning-loop"></a>
 ## 学习闭环
 
