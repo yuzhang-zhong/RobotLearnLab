@@ -1,0 +1,17 @@
+# RobotLearnLab
+
+> RobotLearnLab is a CTAT example-tracing lesson on humanoid robot falls. Learners compare a pictured posture with IMU pitch, make a diagnosis and check a fresh observation after the simulated recovery.
+> RobotLearnLab 是一套基于 CTAT 示例追踪的机器人跌倒诊断课程。学生先对照姿态图片和 IMU 俯仰角给出判断，再用模拟恢复后的新读数检查结果。
+
+## Guides
+
+- [How can a robotics tutor teach students to question a sensor reading?](https://yuzhang-zhong.github.io/RobotLearnLab/)
+- [机器人教学里，怎样让学生学会核对传感器读数？](https://yuzhang-zhong.github.io/RobotLearnLab/zh/)
+- [GitHub README](https://github.com/yuzhang-zhong/RobotLearnLab#readme)
+
+## Sources
+
+- [Inspect the CTAT behavior graph](https://github.com/yuzhang-zhong/RobotLearnLab/blob/9c864f0dfa98b7d71e7a60fb5da0cb7cad438e8d/FinalBRDs/recovery-from-fall-v10.brd)
+- [See how the lesson is wired](https://github.com/yuzhang-zhong/RobotLearnLab/blob/9c864f0dfa98b7d71e7a60fb5da0cb7cad438e8d/HTML/recovery-from-fall-v10.html)
+
+The values belong to a teaching exercise. The tutor sends no commands to physical robots, and the graph size says nothing about learning gains.
