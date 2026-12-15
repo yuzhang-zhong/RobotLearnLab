@@ -22,6 +22,8 @@
 
 [机器人教学里，怎样让学生学会核对传感器读数？](https://yuzhang-zhong.github.io/RobotLearnLab/zh/)
 
+[恢复后必须刚好归零吗？](https://yuzhang-zhong.github.io/RobotLearnLab/zh/#drift) 本课模拟的站立区间含 −20° 至 +20°。新读数 +12° 落在区间内，+21° 在区间外。数值只用于此练习，模拟恢复后要重新读取。
+
 <a id="the-learning-loop"></a>
 ## 学习闭环
 

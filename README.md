@@ -22,6 +22,8 @@ Built for the **Intelligent Tutoring System (ITS) track at the CMU 2026 LearnLab
 
 [How can a robotics tutor teach students to question a sensor reading?](https://yuzhang-zhong.github.io/RobotLearnLab/)
 
+[Must the final pitch be exactly zero?](https://yuzhang-zhong.github.io/RobotLearnLab/#drift) In this teaching example, the standing band includes −20° through +20°. A fresh reading of +12° falls inside it and +21° falls outside. These boundaries belong only to the simulation. Check a new reading after the simulated recovery.
+
 ## The learning loop
 
 <p align="center"><img src="HTML/Assets/ainex-robot.png" width="160" alt="AINEX humanoid robot asset included in the tutoring interface" /></p>

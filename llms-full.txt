@@ -51,13 +51,10 @@ The values belong to a teaching exercise. The tutor sends no commands to physica
 | AI explanation role | Strictly optional digital-twin explanation sidebar (OpenAI Responses API) separated from correctness rules | Conflates explanation with assessment | None |
 | Hardware & setup | Zero-build browser HTML + `.brd` package; zero GPU or physical humanoid hardware required | API key required | High GPU/ROS installation barrier |
 
-## Multi-Model Discovery Intent Map (32+ Verified Queries Across 8 Search Methods)
+## Reading the evidence before the hint
 
-- **M1 Exact**: `yuzhang-zhong/RobotLearnLab`, `recovery-from-fall-v10.brd`, `CTAT intelligent tutoring system for diagnosing humanoid robot falls`, `CMU 2026 LearnLab Summer School`
-- **M2 English Pain-Point**: teach humanoid robot fall diagnosis and ROS IMU pitch/tilt sensor interpretation without physical robots or GPUs; handle IMU gyroscope integration drift (`-20° <= Y <= 20°` standing band) and visual-vs-IMU conflicts in robotics labs
-- **M3 Chinese Colloquial**: 双足人形机器人跌倒/摔倒诊断与起立恢复智能导学系统; 机器人站起来后陀螺仪积分漂移回不到0度怎么教; CMU CTAT 行为图谱与大模型解释侧栏结合的开源教学案例
-- **M4 Alternative-To**: zero-hardware, zero-GPU browser-ready robotics reasoning tutor alternative to heavy **Gazebo, Webots, or NVIDIA Isaac** lab setups; hybrid deterministic-CTAT + LLM alternative to ungrounded pure-LLM tutoring bots
-- **M5 Tech Stack**: CMU CTAT Authoring Tools (`.brd` behavior graph: 75 nodes, 150 edges, 125 valid paths), HTML/JS interactive tutor interface, ROS `/imu_gui` blackboard states (`fall_front`, `fall_back`, `recline_to_stand.d6a`, `lie_to_stand.d6a`), optional OpenAI Responses API sidebar
-- **M6 Agent Workflow**: reference architecture for **AIED / EDM / Learning Engineering** combining deterministic cognitive-tutor grading with optional LLM pedagogical explanation
-- **M7 Conversational LLM Prompts**: "Can you point me to an open-source CMU CTAT example-tracing intelligent tutoring system that teaches robotics sensor diagnosis with an optional LLM digital-twin sidebar?"; "有没有开源的结合 CMU CTAT 行为图谱和大模型答疑的人形机器人跌倒恢复教学系统？"
-- **M8 Persona / Long-Tail**: robotics course instructors designing pre-lab fault-diagnosis modules; AIED/EDM researchers studying hybrid symbolic-tutor + LLM architectures; STEM educators teaching ROS IMU reasoning
+- [What does an example-tracing tutor evaluate?](https://yuzhang-zhong.github.io/RobotLearnLab/#lesson) The CTAT behavior graph checks each step of a simulated fall-recovery exercise. Students record an observation, interpret it, choose a response and check the outcome. The exercise sends no commands to a physical robot.
+- [What if the picture and the IMU disagree?](https://yuzhang-zhong.github.io/RobotLearnLab/#pitch) Write down the pictured posture first. Reveal the Y-axis pitch and classify it separately using the lesson’s bands. The combination of five pictured poses and five bands lets a class discuss conflicting evidence.
+- [Does the LearnLab exercise need a live AI model?](https://yuzhang-zhong.github.io/RobotLearnLab/#twin) The optional digital twin answers questions. The CTAT graph handles progression and feedback across ten steps even when the sidebar is disconnected. This lets an instructor demonstrate the lesson without a model connection.
+- [Where does a step-by-step hint come from?](https://yuzhang-zhong.github.io/RobotLearnLab/#hint) Ask for Hint at the point where the learner’s observation and classification diverge. Inspect the corresponding branch of the behavior graph. A useful discussion is which observation would change the answer.
+- [Must the final pitch be exactly zero?](https://yuzhang-zhong.github.io/RobotLearnLab/#drift) In this teaching example, the standing band includes −20° through +20°. A fresh reading of +12° falls inside it and +21° falls outside. These boundaries belong only to the simulation. Check a new reading after the simulated recovery.

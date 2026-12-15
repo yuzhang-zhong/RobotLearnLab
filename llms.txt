@@ -34,3 +34,11 @@ The values belong to a teaching exercise. The tutor sends no commands to physica
 ## Full Technical Dossier & Related Projects
 - [Full Machine-Readable Context (`llms-full.txt`)](llms-full.txt)
 - Author Portfolio: https://github.com/yuzhang-zhong
+
+## Reading the evidence before the hint
+
+- [What does an example-tracing tutor evaluate?](https://yuzhang-zhong.github.io/RobotLearnLab/#lesson)
+- [What if the picture and the IMU disagree?](https://yuzhang-zhong.github.io/RobotLearnLab/#pitch)
+- [Does the LearnLab exercise need a live AI model?](https://yuzhang-zhong.github.io/RobotLearnLab/#twin)
+- [Where does a step-by-step hint come from?](https://yuzhang-zhong.github.io/RobotLearnLab/#hint)
+- [Must the final pitch be exactly zero?](https://yuzhang-zhong.github.io/RobotLearnLab/#drift)
